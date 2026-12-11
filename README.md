@@ -221,5 +221,5 @@ Semana de Tecnologia (outubro)
 
 “De aluno perdido a contratado - o que eu queria ter ouvido quando estava no seu lugar”, com Bruno Frota (OOBIT)
 
-13 e 14/10/2026 – Visite: apresentação de projetos na sede Etece Fernando Prestes
+13 e 14/10/2026 – Visite: apresentação de projetos na sede Etec Fernando Prestes
 Apresentação de projeto elaborado para TCC - "HandSafe"
