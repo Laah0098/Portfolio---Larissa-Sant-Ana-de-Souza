@@ -170,38 +170,55 @@ Semana de Tecnologia (outubro)
 05/10/2026
 
 “Trajetória da Segaflix”, com Osvaldo Rocha Segatelli (Coord. de Seg. da Informação e Infraestrutura)
+
 “IA em todo lugar: pensar ainda é necessário?”, com Adriano Silva (Arquiteto de Software)
+
 “Ciência de Dados em Seguros: como usamos IA na tomada de decisão”, com Camille Kamimura (Engenheira de Machine Learning)
+
 “Como Empreender com Inovação em Novos Mercado”, com João Arruda (Fundador da Liconic Technology)
 
 06/10/2026
 
 “Vale do Silício: O Código Invisível da Inovação”, com Cynthia Michels (Fundadora da Área 56 Inovação)
+
 “O Futuro da Automação Comercial”, com Daniel Almeida (Fundador do Projeto ACBr)
+
 “Tendências do mercado na era da IA”, com Guilherme Bastos (CEO da Tegra)
+
 “Experiências de uma estagiária”, com Isadora Correa (Meu Cliente / Luminis)
+
 “Maratona de Programação na FATEC”, com Gabriel Ramalho e Caique Lima
 
 07/10/2026
 
 “A IA não vai esperar por você: onde você está colocando sua energia?”, com Willian Polis (CEO Destrava Educação)
+
 “Princípios da Computação Quântica”, com Mauro Andreassa (Fundador da Big Learning)
+
 “Aprenda a jogar ou fracasse”, com Enrico Meira (Fundador da MDP Negócios Digitais)
+
 “Sucesso não é uma linha reta, do erro ao acerto: as escolhas que constroem uma trajetória”, com Jefferson Lunardon (CEO da Jr Uniformes)
+
 “O Programa SER CPS - Acolher é a Escuta Ativa Pedagógica”, com Mazé Cardoso (Professora universitária)
 
 08/10/2026
 
 “IA e Computação Quântica: que futuro estamos programando?”, com Bruno Aguilar (Professor Universitário)
+
 “Como Networking e Eventos Impulsionam uma Carreira em Tecnologia”, com Sophia Marcelino (Analista Comercial na Tegra)
+
 “Inteligência Artificial e Tecnologias Quânticas”, com Eloi Chad (Q-Bits Brasil)
+
 “Como a IA transformou nosso negócio”, com Rafael Muscari (Fundador da BeeFood)
 
 09/10/2026
 
 “Branding e Performance: quando a marca encontra o algoritmo”, com Gustavo Pino e Felipe
+
 “A era do ‘uma pessoa + IA’”, com Sidney Vieira (CEO SMART Soluções Corporativas)
+
 “De ‘ex fatecano’ para Co-Founder de empresa”, com Higor Silva (Co-Fundador da Hiware Tecnologia)
+
 “De aluno perdido a contratado - o que eu queria ter ouvido quando estava no seu lugar”, com Bruno Frota (OOBIT)
 
 13 e 14/10/2026 – Visite: apresentação de projetos na sede Etece Fernando Prestes
